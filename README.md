@@ -1,8 +1,8 @@
 # HR-Employee-Attrition-Analysis
 End-to-end HR Employee Attrition  Analysis using Excel, MYSQL, and Power BI to analyze employee trends, Attrition rates, job satisfaction, and workforce insights.
-HR Employee Attrition Analysis – Excel, SQL & Power BI
+HR Employee Attrition Analysis – Excel, SQL & Power BI.
 
-Project Overview
+## Project Overview
 
 This project focuses on analysing employee attrition and workforce information using Microsoft Excel, MySQL and Power BI.
 
@@ -10,7 +10,7 @@ The objective is to understand employee attrition patterns, analyse workforce de
 
 The project uses a dataset containing 100,000 employee records to perform HR analytics and develop an interactive dashboard.
 
-Tools & Technologies
+## Tools & Technologies
 
 - Microsoft Excel
 - MySQL
@@ -22,7 +22,7 @@ Tools & Technologies
 - Data Analysis
 - Data Visualization
 
-Dataset Description
+## Dataset Description
 
 The dataset contains 100,000 employee records with the following attributes:
 
@@ -42,7 +42,7 @@ The dataset contains 100,000 employee records with the following attributes:
 - Performance Rating
 - Attrition
 
-Key Business Questions
+## Key Business Questions
 
 1. What is the total number of employees?
 2. What is the overall employee attrition rate?
@@ -55,7 +55,7 @@ Key Business Questions
 9. Which job roles have higher employee turnover?
 10. How does work-life balance relate to attrition?
 
-SQL Analysis
+# SQL Analysis
 
 Used MySQL to analyse employee information and answer important HR business questions.
 
@@ -100,7 +100,7 @@ SELECT
 FROM employee
 GROUP BY Department;
 
-Power BI Dashboard Features
+## Power BI Dashboard Features
 
 - Total employee KPI
 - Employee attrition count
@@ -144,7 +144,7 @@ Add your HR dashboard screenshot below.
 
 "HR Employee Attrition Dashboard" (images/HR-Employee-Attrition-Dashboard.png)
 
-Key Learnings
+## Key Learnings
 
 - Improved Excel data preparation skills.
 - Developed practical MySQL query-writing skills.
@@ -153,14 +153,14 @@ Key Learnings
 - Learned to convert raw employee data into meaningful HR insights.
 - Developed an understanding of employee attrition and workforce analytics.
 
-Project Files
+## Project Files
 
 - Excel dataset or working file (.xlsx)
 - MySQL queries (.sql)
 - Power BI dashboard (.pbix)
 - Dashboard screenshot (.png)
 
-Conclusion
+## Conclusion
 
 This project demonstrates practical knowledge of Excel, MySQL, Power BI, SQL analysis, data transformation and business intelligence.
 
