@@ -154,7 +154,7 @@ Add your HR dashboard screenshot below.
 - Developed an understanding of employee attrition and workforce analytics.
 
 ## Project Files
-- Power BI dashboard File.(https://youtu.be/oRUzlesi1fo)
+- Power BI dashboard File.(https://youtu.be/uw1JqbTbfag)
 - Dashboard screenshot (.png)
 
 ## Conclusion
