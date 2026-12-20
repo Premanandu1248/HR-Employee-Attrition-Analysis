@@ -154,10 +154,7 @@ Add your HR dashboard screenshot below.
 - Developed an understanding of employee attrition and workforce analytics.
 
 ## Project Files
-
-- Excel dataset or working file (.xlsx)
-- MySQL queries (.sql)
-- Power BI dashboard (.pbix)
+- Power BI dashboard File.(https://youtu.be/oRUzlesi1fo)
 - Dashboard screenshot (.png)
 
 ## Conclusion
