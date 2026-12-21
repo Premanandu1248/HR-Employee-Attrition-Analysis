@@ -136,17 +136,8 @@ Phase 3: Power BI
 - Designed an interactive HR analytics dashboard.
 - Analysed employee demographics, income and attrition patterns.
 
-Dashboard Preview
+## Dashboard Preview
 "HR Employee Attrition Dashboard = (https://drive.google.com/file/d/149FxAOvlPKz0GUZlaoPcpZT2_8I8z42T/view?usp=drive_link)
-
-## Key Learnings
-
-- Improved Excel data preparation skills.
-- Developed practical MySQL query-writing skills.
-- Practised aggregate functions, conditional calculations and GROUP BY analysis.
-- Improved Power BI dashboard development skills.
-- Learned to convert raw employee data into meaningful HR insights.
-- Developed an understanding of employee attrition and workforce analytics.
 
 ## Project Files
 - Power BI dashboard File.(https://youtu.be/uw1JqbTbfag)
