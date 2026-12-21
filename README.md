@@ -139,10 +139,7 @@ Phase 3: Power BI
 - Analysed employee demographics, income and attrition patterns.
 
 Dashboard Preview
-
-Add your HR dashboard screenshot below.
-
-"HR Employee Attrition Dashboard" (images/HR-Employee-Attrition-Dashboard.png)
+"HR Employee Attrition Dashboard = (https://drive.google.com/file/d/149FxAOvlPKz0GUZlaoPcpZT2_8I8z42T/view?usp=drive_link)
 
 ## Key Learnings
 
