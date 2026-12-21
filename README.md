@@ -150,10 +150,12 @@ Dashboard Preview
 
 ## Project Files
 - Power BI dashboard File.(https://youtu.be/uw1JqbTbfag)
-- Dashboard screenshot (.png)
 
 ## Conclusion
 
 This project demonstrates practical knowledge of Excel, MySQL, Power BI, SQL analysis, data transformation and business intelligence.
-
 It provides hands-on experience in analysing HR data and converting business requirements into meaningful analytical insights.
+
+## Project
+
+![image Alt](https://github.com/Premanandu1248/HR-Employee-Attrition-Analysis/blob/3554b1f2ff00ff17837748f0dce7c8398f0c7bfc/HR%20Analytical%20dashboard.png)
