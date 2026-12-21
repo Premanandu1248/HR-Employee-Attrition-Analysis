@@ -5,10 +5,8 @@ HR Employee Attrition Analysis – Excel, SQL & Power BI.
 ## Project Overview
 
 This project focuses on analysing employee attrition and workforce information using Microsoft Excel, MySQL and Power BI.
-
 The objective is to understand employee attrition patterns, analyse workforce demographics, evaluate job satisfaction, explore salary distribution and identify factors associated with employee turnover.
-
-The project uses a dataset containing 100,000 employee records to perform HR analytics and develop an interactive dashboard.
+The project uses a dataset containing 93K employee records to perform HR analytics and develop an interactive dashboard.
 
 ## Tools & Technologies
 
@@ -24,7 +22,7 @@ The project uses a dataset containing 100,000 employee records to perform HR ana
 
 ## Dataset Description
 
-The dataset contains 100,000 employee records with the following attributes:
+The dataset contains 93,000 employee records with the following attributes:
 
 - Employee ID
 - Age
